@@ -21,9 +21,8 @@
 * Scripts: `JavaScript (Babel)`
 * Markup:  `HTML`
 * Stylesheets: `CSS`
-* Angular Routers: `ngRoute`, `ui-router`
-* CSS Frameworks: `Bootstrap`
-  * Option to include `UI Bootstrap`
+* Angular Routers: `ui-router`
+* CSS Frameworks: `Bootstrap`,`UI Bootstrap`,`angular-material`
 
 **Server**
 
